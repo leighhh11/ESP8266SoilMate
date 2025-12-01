@@ -2,8 +2,8 @@
 #include "time.h"
 
 // ====== Wi-Fi credentials ======
-const char* ssid = "Mama Nelle";
-const char* password = "allyouneedisdebayninlife";
+const char* ssid = "YOUR_WIFI_SSID";
+const char* password = "YOUR_WIFI_PASSWORD";
 
 // ====== MAX CLIENTS ======
 #define MAX_CLIENTS 10
